@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Service Overseer — Orientation Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --cream: #F5F0E8; --mustard: #C9A84C; --mustard-light: #E8C96A; --dark: #1A1A18; --dark-mid: #2D2D2A; --warm-grey: #7A7870; --rule: #C9A84C44; --white: #FDFCF9; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background-color: var(--dark); color: var(--cream); font-family: 'Jost', sans-serif; font-weight: 300; line-height: 1.75; min-height: 100vh; }
+  .page-wrap { max-width: 680px; margin: 0 auto; padding: 0 24px 80px; }
+  .header-band { background-color: var(--mustard); margin: 0 -24px; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; }
+  .dept-label { font-weight: 600; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--dark); }
+  .guide-tag { font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--dark); opacity: 0.7; }
+  .salutation-block { padding: 52px 0 36px; border-bottom: 1px solid var(--rule); }
+  .to-line { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 15px; color: var(--warm-grey); margin-bottom: 6px; }
+  .salutation-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(34px, 8vw, 52px); font-weight: 500; line-height: 1.1; color: var(--white); margin-bottom: 10px; }
+  .salutation-sub { font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--mustard); font-weight: 400; }
+  .verse-block { margin: 40px 0; padding: 24px 28px; border-left: 3px solid var(--mustard); background: rgba(201, 168, 76, 0.06); }
+  .verse-text { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 17px; line-height: 1.6; color: var(--cream); margin-bottom: 8px; }
+  .verse-ref { font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--mustard); }
+  .section { margin-top: 44px; }
+  .section-label { font-size: 10px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--mustard); margin-bottom: 14px; display: flex; align-items: center; gap: 12px; }
+  .section-label::after { content: ''; flex: 1; height: 1px; background: var(--rule); }
+  .section-heading { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 500; color: var(--white); margin-bottom: 16px; line-height: 1.2; }
+  .body-text { font-size: 15px; color: var(--cream); line-height: 1.8; margin-bottom: 16px; }
+  strong { font-weight: 600; color: var(--white); }
+  .sub-heading { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--mustard-light); margin: 28px 0 12px; }
+  ul.clean-list { list-style: none; padding: 0; margin-bottom: 16px; }
+  ul.clean-list li { font-size: 15px; color: var(--cream); line-height: 1.75; padding: 7px 0 7px 20px; position: relative; border-bottom: 1px solid rgba(201, 168, 76, 0.1); }
+  ul.clean-list li:last-child { border-bottom: none; }
+  ul.clean-list li::before { content: ''; position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 5px; height: 5px; border-radius: 50%; background: var(--mustard); }
+  .info-card { background: var(--dark-mid); border: 1px solid rgba(201, 168, 76, 0.2); border-radius: 2px; padding: 24px 28px; margin-bottom: 16px; }
+  .info-card-row { display: flex; gap: 16px; padding: 8px 0; border-bottom: 1px solid rgba(201, 168, 76, 0.1); align-items: baseline; }
+  .info-card-row:last-child { border-bottom: none; }
+  .info-label { font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mustard); min-width: 110px; }
+  .info-value { font-size: 14px; color: var(--cream); line-height: 1.6; }
+  .sop-table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+  .sop-table thead tr { background: var(--dark-mid); }
+  .sop-table thead th { font-size: 10px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--mustard); padding: 10px 14px; text-align: left; border-bottom: 1px solid var(--rule); }
+  .sop-table tbody tr { border-bottom: 1px solid rgba(201, 168, 76, 0.1); }
+  .sop-table tbody td { font-size: 14px; color: var(--cream); padding: 11px 14px; vertical-align: top; line-height: 1.6; }
+  .sop-table tbody td:first-child { color: var(--mustard-light); font-weight: 500; white-space: nowrap; }
+  .timeline { width: 100%; border-collapse: collapse; margin-top: 8px; }
+  .timeline thead tr { background: var(--mustard); }
+  .timeline thead th { font-size: 10px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--dark); padding: 10px 14px; text-align: left; }
+  .timeline tbody tr { border-bottom: 1px solid rgba(201, 168, 76, 0.12); }
+  .timeline tbody tr:nth-child(even) { background: rgba(201, 168, 76, 0.04); }
+  .timeline tbody td { font-size: 14px; color: var(--cream); padding: 12px 14px; vertical-align: top; line-height: 1.65; }
+  .timeline tbody td:first-child { font-weight: 500; color: var(--mustard-light); white-space: nowrap; width: 90px; }
+  .closing-block { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--rule); }
+  .closing-verse { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 18px; line-height: 1.65; color: var(--cream); margin-bottom: 28px; }
+  .sign-off { font-family: 'Cormorant Garamond', serif; font-size: 15px; color: var(--warm-grey); line-height: 2; }
+  .sign-off strong { color: var(--cream); font-weight: 500; }
+  .footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--rule); display: flex; justify-content: space-between; }
+  .footer-dept, .footer-year { font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--warm-grey); }
+</style>
+</head>
+<body>
+<div class="page-wrap">
+  <div class="header-band">
+    <span class="dept-label">Ushering Department</span>
+    <span class="guide-tag">Orientation Guide</span>
+  </div>
+
+  <div class="salutation-block">
+    <p class="to-line">To Brian, from Caleb and Makena —</p>
+    <h1 class="salutation-title">You Command<br>the Floor.</h1>
+    <p class="salutation-sub">Service Overseer — Orientation Guide</p>
+  </div>
+
+  <div class="verse-block">
+    <p class="verse-text">"Let all things be done decently and in order."</p>
+    <p class="verse-ref">1 Corinthians 14:40 — Brian's Role Verse</p>
+  </div>
+
+  <div class="section">
+    <p class="body-text">
+      Brian, you are stepping into the Service Overseer role. Every Sunday, from the moment the doors open to the moment the last person leaves, the floor is yours to command. Order, composure, and decisiveness are not aspirations for this role — they are the baseline.
+    </p>
+    <p class="body-text">
+      Every usher on the floor reports to you on Sunday. They look to you for direction, for calm, and for the standard. Whatever temperature you bring, the floor catches it. Read this guide carefully.
+    </p>
+  </div>
+
+  <div class="section">
+    <p class="section-label">Reporting Lines</p>
+    <h2 class="section-heading">Who You Report To</h2>
+    <div class="info-card">
+      <div class="info-card-row">
+        <span class="info-label">Directly</span>
+        <span class="info-value"><strong>Makena</strong> — ChairLady. All operational matters — floor reports, conduct issues, monthly flags — go to her.</span>
+      </div>
+      <div class="info-card-row">
+        <span class="info-label">Pastorally</span>
+        <span class="info-value"><strong>Jack</strong> — Chairperson. Any pastoral concern about a usher or within the team goes to him.</span>
+      </div>
+      <div class="info-card-row">
+        <span class="info-label">You Oversee</span>
+        <span class="info-value">All general ushers on the floor, every Sunday.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <p class="section-label">Your Responsibilities</p>
+    <h2 class="section-heading">What You Do</h2>
+    <p class="body-text">In one sentence: you ensure that every Sunday service runs with visible excellence — every station covered, every usher briefed, every situation handled.</p>
+
+    <p class="sub-heading">Every Sunday</p>
+    <ul class="clean-list">
+      <li>Arrive first among the ushers — you open the pre-service briefing</li>
+      <li>Assign every usher to their station before the doors open — no usher stands without a station</li>
+      <li>Monitor all stations throughout service: move quietly, stay observant</li>
+      <li>Handle all floor-level situations: latecomer guidance, overflow, disruptions, and any medical moments</li>
+      <li>Lead the post-service debrief and report to Makena with a written summary</li>
+      <li>Release ushers from their stations after service — they do not leave until you do</li>
+    </ul>
+
+    <p class="sub-heading">Every Month</p>
+    <ul class="clean-list">
+      <li>Compile any recurring floor issues to raise at the monthly check-in via Makena</li>
+      <li>Flag any usher with consistent conduct, punctuality, or station performance issues to Makena</li>
+    </ul>
+
+    <p class="sub-heading">Ongoing Standards</p>
+    <ul class="clean-list">
+      <li>Know the station plan before you arrive — not when you get there</li>
+      <li>Escalate any situation you cannot resolve on the floor to Makena immediately</li>
+      <li>Never handle a disciplinary matter unilaterally — document what happened and escalate to Makena</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <p class="section-label">Procedures</p>
+    <h2 class="section-heading">SOPs You Are Part Of</h2>
+    <table class="sop-table">
+      <thead><tr><th>SOP</th><th>Your Role</th></tr></thead>
+      <tbody>
+        <tr><td>SOP 01 — Sunday Execution</td><td>Primary owner on the floor; runs the pre-service briefing and post-service debrief</td></tr>
+        <tr><td>SOP 02 — Offerings & Kitty</td><td>Coordinates offering flow with Naomi during service</td></tr>
+        <tr><td>SOP 05 — Sash Management</td><td>Checks and enforces correct sash wear on every Sunday</td></tr>
+        <tr><td>SOP 06 — Sunday Debrief</td><td>Leads the debrief; sends the written report to Makena</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <p class="section-label">Your First Month</p>
+    <h2 class="section-heading">The First 30 Days</h2>
+    <table class="timeline">
+      <thead><tr><th>Week</th><th>Focus</th></tr></thead>
+      <tbody>
+        <tr><td>Week 1</td><td>Receive this guide. Be briefed by Caleb and Makena. Shadow the outgoing Service Overseer through the full Sunday operation — briefing to debrief.</td></tr>
+        <tr><td>Week 2</td><td>Run the pre-service briefing with the outgoing Overseer present. Observe how stations are assigned and monitored.</td></tr>
+        <tr><td>Week 3</td><td>Lead your first full Sunday independently — briefing, floor management, and debrief.</td></tr>
+        <tr><td>Week 4</td><td>Submit your first monthly floor report to Makena. She will review it with you.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="closing-block">
+    <p class="closing-verse">"The floor is only as calm as you are. Your composure sets the standard every Sunday."</p>
+    <p class="sign-off">
+      With full confidence in your leadership,<br><br>
+      <strong>Caleb</strong> — Overseer<br>
+      <strong>Makena</strong> — ChairLady<br>
+      Ushering Department
+    </p>
+  </div>
+
+  <div class="footer">
+    <span class="footer-dept">Ushering Department</span>
+    <span class="footer-year">2026</span>
+  </div>
+</div>
+</body>
+</html>
